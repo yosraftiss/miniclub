@@ -1,0 +1,10 @@
+server {
+    listen 80;
+    root /usr/share/nginx/html;
+    index index.html;
+
+    # les appels /api/... sont envoyés au backend
+    location /api/ {
+        proxy_pass ${BACKEND_URL};
+    }
+}
