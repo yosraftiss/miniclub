@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MiniClub - Gestion de club</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>MiniClub</h1>
+    <p>Gestion des membres du club</p>
+  </header>
+
+  <main>
+    <!-- Formulaire d'ajout d'un membre -->
+    <form id="member-form">
+      <input id="nom" type="text" placeholder="Nom du membre">
+      <select id="role">
+        <option>Membre</option>
+        <option>Président</option>
+        <option>Trésorier</option>
+        <option>Secrétaire</option>
+      </select>
+      <button type="submit">Ajouter</button>
+    </form>
+    <p id="message"></p>
+
+    <!-- Liste des membres (remplie par app.js) -->
+    <h2>Membres (<span id="count">0</span>)</h2>
+    <ul id="members"></ul>
+  </main>
+
+  <footer>Version : <span id="version">...</span></footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

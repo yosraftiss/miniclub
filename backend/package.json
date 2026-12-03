@@ -1,0 +1,14 @@
+{
+  "name": "miniclub-backend",
+  "version": "1.0.0",
+  "description": "API REST de MiniClub (gestion des membres d'un club)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "4.21.2"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,5 @@
+# Fins de ligne Unix (LF) dans le dépôt, même si on travaille sous Windows.
+# Sinon les scripts .sh lancés par Jenkins (Linux) plantent avec "bash\r: not found".
+* text=auto eol=lf
+*.sh text eol=lf
+Jenkinsfile* text eol=lf

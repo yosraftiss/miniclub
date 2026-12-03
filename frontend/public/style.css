@@ -1,0 +1,22 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 600px;
+  margin: 40px auto;
+  color: #222;
+}
+header {
+  background: #0078d4;
+  color: white;
+  padding: 16px;
+  border-radius: 8px;
+}
+header h1 { margin: 0; }
+header p  { margin: 4px 0 0; }
+form { margin: 20px 0 8px; display: flex; gap: 8px; }
+input { flex: 1; padding: 6px; }
+button { cursor: pointer; }
+ul { padding-left: 20px; }
+li { margin: 6px 0; }
+li button { margin-left: 8px; font-size: 12px; }
+#message { color: #0078d4; min-height: 1em; }
+footer { margin-top: 30px; color: #777; font-size: 13px; }
